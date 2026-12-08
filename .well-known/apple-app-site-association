@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H43AM284D7.com.khoale.buddyportfolio"],
+        "components": [
+          { "/": "/buddyportfolio/s/*", "comment": "A stock: opens Stock Analysis" },
+          { "/": "/buddyportfolio/c/*", "comment": "A chart card: opens the full-screen chart (?r=1Y picks the range)" }
+        ]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["H43AM284D7.com.khoale.buddyportfolio.Clip"]
+  }
+}
